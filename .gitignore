@@ -1,0 +1,14 @@
+# Compiled files
+*.out
+a.out
+*.o
+*.obj
+*.dll
+*.pdb
+
+# Local IDE settings
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
